@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="gallery.html" class="dropbtn">My Gallery</a>
+                <div class="dropdown-content">
+                    <a href="stills.html">Stills</a>
+                    <a href="modelling.html">Modelling</a>
+                    <a href="styling.html">Styling</a>
+                    <a href="motions.html">Motions</a>
+                </div>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Styling Page Content -->
+    <div class="gallery">
+        <img src="placeholder1.jpg" class="gallery-item" onclick="openSlideshow(0)">
+        <img src="placeholder2.jpg" class="gallery-item" onclick="openSlideshow(1)">
+        <img src="placeholder3.jpg" class="gallery-item" onclick="openSlideshow(2)">
+        <img src="placeholder4.jpg" class="gallery-item" onclick="openSlideshow(3)">
+        <img src="placeholder5.jpg" class="gallery-item" onclick="openSlideshow(4)">
+        <img src="placeholder6.jpg" class="gallery-item" onclick="openSlideshow(5)">
+        <img src="placeholder7.jpg" class="gallery-item" onclick="openSlideshow(6)">
+        <img src="placeholder8.jpg" class="gallery-item" onclick="openSlideshow(7)">
+        <img src="placeholder9.jpg" class="gallery-item" onclick="openSlideshow(8)">
+        <img src="placeholder10.jpg" class="gallery-item" onclick="openSlideshow(9)">
+        <img src="placeholder11.jpg" class="gallery-item" onclick="openSlideshow(10)">
+        <img src="placeholder12.jpg" class="gallery-item" onclick="openSlideshow(11)">
+        <img src="placeholder13.jpg" class="gallery-item" onclick="openSlideshow(12)">
+        <img src="placeholder14.jpg" class="gallery-item" onclick="openSlideshow(13)">
+        <img src="placeholder15.jpg" class="gallery-item" onclick="openSlideshow(14)">
+    </div>
+
+    <!-- Slideshow Modal -->
+    <div id="slideshowModal" class="modal">
+        <span class="close" onclick="closeSlideshow()">&times;</span>
+        <img id="slideshowImage" class="modal-content">
+        <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
