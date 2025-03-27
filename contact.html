@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script src="contact.js"></script>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown-menu">
+                <a href="gallery.html">My Gallery</a>
+                <ul class="dropdown-menu">
+                    <li><a href="stills.html">Stills</a></li>
+                    <li><a href="modelling.html">Modelling</a></li>
+                    <li><a href="styling.html">Styling</a></li>
+                    <li><a href="motion.html">Motion</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contact Page Layout -->
+    <section class="contact-container">
+        <div class="contact-image">
+            <img src="DEVIN CHEESEMAN/1...jpg" alt="Contact Image">
+        </div>
+        <div class="contact-form">
+            <p>📞 +27 83 524 0940</p>
+            <p>📧 devindigitally@gmail.com</p>
+            <p>📷 @devindigitally</p>
+
+            <div class="form-box">
+                <h2>Get In Touch</h2>
+                <form action="send_email.php" method="post">
+                    <input type="text" name="first_name" placeholder="First Name" required>
+                    <input type="text" name="surname" placeholder="Surname" required>
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
