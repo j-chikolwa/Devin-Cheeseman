@@ -1,52 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Devin Cheeseman</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devin Cheeseman</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-    <header>
-        <div class="hero">
-            <div class="image-container">
-                <img src="IMG-20250126-WA0013.jpg" alt="Left Image">
-                <img src="IMG-20250126-WA0012.jpg" alt="Right Image">
-            </div>
-            <h1>Devin Cheeseman</h1>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="homepage.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li class="dropdown">
-                    <a href="#">My Gallery ▼</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="stills.html">Stills</a></li>
-                        <li><a href="modelling.html">Modelling</a></li>
-                        <li><a href="styling.html">Styling</a></li>
-                        <li><a href="motion.html">Motion</a></li>
-                    </ul>
-                </li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <section class="slideshow">
-        <div class="slides">
-            <img src="STILLS/aisha- favourite/1.jpg" alt="Slide 1">
-            <img src="STILLS/celeste- favourite/0.jpg" alt="Slide 2">
-            <img src="STILLS/horrid- favourite/1.jpg" alt="Slide 3">
-            <img src="STILLS/jordan-favourite-styling/1.jpg" alt="Slide 4">
-            <img src="STILLS/lee- favourite-styling/1.jpg" alt="Slide 5">
-            <img src="STILLS/tshiamo-favourite-styling/1.jpg" alt="Slide 6">
-            <img src="STILLS/deborah/6.jpg" alt="Slide 7">
-            <img src="STILLS/meadow/1.jpg" alt="Slide 8">
-            <img src="STILLS/misc/39.jpg" alt="Slide 9">
-            <img src="STILLS/sean/1.jpg" alt="Slide 10">
-        </div>
-    </section>
-    <script src="script.js"></script>
+  <!-- Header -->
+<header>
+  <div class="hero">
+    <div class="slideshow-container">
+      <img src="assets/images/IMG-20250126-WA0013.jpg" alt="Slide 1" class="slide">
+      <img src="assets/images/IMG-20250126-WA0012.jpg" alt="Slide 2" class="slide">
+    </div>
+    <div class="hero-overlay">
+      <h1>Devin Cheeseman</h1>
+      <p>Creative Photographer & Digital Artist</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="dropdown">
+          <a href="#">My Gallery ▼</a>
+          <ul class="dropdown-menu">
+            <li><a href="stills.html">Stills</a></li>
+            <li><a href="modelling.html">Modelling</a></li>
+            <li><a href="styling.html">Styling</a></li>
+            <li><a href="motion.html">Motion</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+  <!-- Slideshow -->
+  <section class="slideshow">
+    <div class="slides">
+      <img src="assets/images/STILLS/aisha- favourite/1.jpg" alt="Slide 1">
+      <img src="assets/images/STILLS/celeste- favourite/0.jpg" alt="Slide 2">
+      <img src="assets/images/STILLS/horrid- favourite/1.jpg" alt="Slide 3">
+      <img src="assets/images/STILLS/jordan-favourite-styling/1.jpg" alt="Slide 4">
+      <img src="assets/images/STILLS/lee- favourite-styling/1.jpg" alt="Slide 5">
+      <img src="assets/images/STILLS/tshiamo-favourite-styling/1.jpg" alt="Slide 6">
+      <img src="assets/images/STILLS/deborah/6.jpg" alt="Slide 7">
+      <img src="assets/images/STILLS/meadow/1.jpg" alt="Slide 8">
+      <img src="assets/images/STILLS/misc/39.jpg" alt="Slide 9">
+      <img src="assets/images/STILLS/sean/1.jpg" alt="Slide 10">
+    </div>
+  </section>
+
+  <!-- Services / What Devin Does -->
+  <section class="intro-services">
+    <h2>Creative Direction | Styling | Motion</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Photography</h3>
+        <p>Capturing raw emotion and timeless visuals.</p>
+      </div>
+      <div class="card">
+        <h3>Styling & Art Direction</h3>
+        <p>Building bold looks and curated aesthetics.</p>
+      </div>
+      <div class="card">
+        <h3>Motion & Editing</h3>
+        <p>Storytelling through film, movement, and vibe.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Teaser -->
+  <section class="portfolio-preview">
+    <h2>Explore My Work</h2>
+    <p>Step into my gallery to see more stills, styling, and motion projects.</p>
+    <a class="btn" href="stills.html">View Gallery</a>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What People Say</h2>
+    <blockquote>
+      “Devin brought our vision to life with unmatched creativity.”
+    </blockquote>
+    <p class="author">— Client Name</p>
+    <blockquote>
+      “Professional, artistic, and always delivering above expectations.”
+    </blockquote>
+    <p class="author">— Another Client</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Devin Cheeseman. All Rights Reserved.</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/scrollFade.js"></script>
 </body>
 </html>
- 

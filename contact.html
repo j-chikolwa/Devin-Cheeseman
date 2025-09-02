@@ -1,54 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Devin Cheeseman</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<script src="contact.js"></script>
 <body>
+  <!-- Navigation Bar -->
+  <nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="#">My Gallery ▼</a>
+      <ul class="dropdown-menu">
+        <li><a href="stills.html">Stills</a></li>
+        <li><a href="modelling.html">Modelling</a></li>
+        <li><a href="styling.html">Styling</a></li>
+        <li><a href="motion.html">Motion</a></li>
+      </ul>
+    </li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <ul>
-            <li><a href="homepage.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li class="dropdown-menu">
-                <a href="gallery.html">My Gallery</a>
-                <ul class="dropdown-menu">
-                    <li><a href="stills.html">Stills</a></li>
-                    <li><a href="modelling.html">Modelling</a></li>
-                    <li><a href="styling.html">Styling</a></li>
-                    <li><a href="motion.html">Motion</a></li>
-                </ul>
-            </li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+  <!-- Contact Section -->
+  <section class="contact-container">
+    <div class="contact-info">
+      <h1>Contact Devin</h1>
+      <p>📞 <a href="tel:+27835240940">+27 83 524 0940</a></p>
+      <p>📧 <a href="mailto:devindigitally@gmail.com">devindigitally@gmail.com</a></p>
+      <p>📷 <a href="https://instagram.com/devindigitally" target="_blank">@devindigitally</a></p>
+    </div>
 
-    <!-- Contact Page Layout -->
-    <section class="contact-container">
-        <div class="contact-image">
-            <img src="DEVIN CHEESEMAN/1...jpg" alt="Contact Image">
-        </div>
-        <div class="contact-form">
-            <p>📞 +27 83 524 0940</p>
-            <p>📧 devindigitally@gmail.com</p>
-            <p>📷 @devindigitally</p>
-
-            <div class="form-box">
-                <h2>Get In Touch</h2>
-                <form action="send_email.php" method="post">
-                    <input type="text" name="first_name" placeholder="First Name" required>
-                    <input type="text" name="surname" placeholder="Surname" required>
-                    <input type="tel" name="phone" placeholder="Phone Number" required>
-                    <input type="email" name="email" placeholder="Email Address" required>
-                    <button type="submit">Submit</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
+    <div class="contact-form">
+      <h2>Send a Message</h2>
+      <form action="send_email.php" method="POST">
+        <input type="text" name="first_name" placeholder="First Name" required>
+        <input type="text" name="surname" placeholder="Surname" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <textarea name="message" placeholder="Your Message..." required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
 </body>
+
+<footer>
+    <p>&copy; 2025 Devin Cheeseman. All Rights Reserved.</p>
+  </footer>
+  
 </html>
+
+

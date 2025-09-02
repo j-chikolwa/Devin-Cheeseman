@@ -1,0 +1,399 @@
+/* ==============================
+   Fonts
+   ============================== */
+@font-face {
+    font-family: 'Couture';
+    src: url('Couture.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Coolvetica';
+    src: url('Coolvetica.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Berthold Akzidenz Grotesk';
+    src: url('Berthold-Akzidenz-Grotesk.ttf') format('truetype');
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Coolvetica&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Berthold+Akzidenz+Grotesk&display=swap');
+
+/* ==============================
+   Body & General
+   ============================== */
+body {
+    font-family: 'Berthold Akzidenz Grotesk', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    text-align: center;
+    scroll-behavior: smooth;
+}
+
+/* ==============================
+   Header & Hero
+   ============================== */
+.hero {
+    position: relative;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.image-container img {
+    width: 45%;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+    font-family: 'Couture', sans-serif;
+    font-size: 48px;
+    color: blue;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ==============================
+   Navigation
+   ============================== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Coolvetica', sans-serif;
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #ff4c60;
+    transition: width 0.3s ease;
+    margin-top: 5px;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* ==============================
+   Slideshow
+   ============================== */
+.slideshow {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides img {
+    width: 100%;
+    display: none;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.slides img:first-child {
+    display: block;
+}
+
+.slides img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* ==============================
+   About / Sections
+   ============================== */
+.about {
+    width: 80%;
+    margin: 50px auto;
+    text-align: left;
+}
+
+.about h2 {
+    font-family: 'Coolvetica', sans-serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.about-text {
+    width: 48%;
+    font-family: 'Berthold Akzidenz Grotesk', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about-images img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   Gallery
+   ============================== */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 200px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* ==============================
+   Motions / Videos
+   ============================== */
+.motions-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.video {
+    width: 80%;
+    max-width: 600px;
+    margin: 10px 0;
+}
+
+video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ==============================
+   Contact Form
+   ============================== */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+.contact-image img {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.contact-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.form-box h2 {
+    margin-bottom: 15px;
+    font-family: 'Coolvetica', sans-serif;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+form input:focus {
+    border-color: #ff4c60;
+    box-shadow: 0 0 10px rgba(255,76,96,0.3);
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #ff4c60;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.4s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+form button:hover {
+    background: #e03e52;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(224,62,82,0.3);
+}
+
+/* ==============================
+   Section Fade-in Animation
+   ============================== */
+section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==============================
+   Responsive
+   ============================== */
+@media (max-width: 768px) {
+    .image-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/* Hero on Gallery page */
+.hero-gallery {
+  text-align: center;
+  padding: 100px 20px 50px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('assets/images/IMG-20250126-WA0013.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.hero-gallery h1 {
+  font-family: 'Couture', sans-serif;
+  font-size: 60px;
+  margin: 0;
+}
+
+.hero-gallery p {
+  font-family: 'Coolvetica', sans-serif;
+  font-size: 22px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* Gallery Categories */
+.gallery-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 20px;
+}
+
+.category-card {
+  position: relative;
+  overflow: hidden;
+  width: 250px;
+  height: 250px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.category-card:hover img {
+  transform: scale(1.1);
+}
+
+.category-name {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-family: 'Coolvetica', sans-serif;
+  font-size: 20px;
+}
